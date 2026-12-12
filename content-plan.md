@@ -621,3 +621,15 @@
 368. ✅ *Авторы.* Йеспер присылает первые страницы рукописи для журнала. → `pervye-dve-stranitsy.md`
 369. ✅ *Переписка, цепочка из двух писем.* Давид и Клара находят сборник задач для сына курьера. → `mozhno-podozhdat-vnizu.md` → `re-mozhno-podozhdat-vnizu.md`
 370. ✅ *Последние правки.* Тис уточняет сноску о строке переводчицы. → `stroka-pod-snoskoy.md`
+371. ✅ Ответ про полотенце → `otvet-pro-polotentse.md`
+372. ✅ Коробка с образцами → `korobka-s-obraztsami.md` → `re-korobka-s-obraztsami.md`
+373. ✅ Полка для ключей → `polka-dlya-klyuchey.md`
+374. ✅ Пила у двери → `pila-u-dveri.md`
+375. ✅ Книга с надписью → `kniga-s-nadpisyu.md`
+376. ✅ Подпись к рисунку → `podpis-k-risunku.md` → `re-podpis-k-risunku.md`
+377. ✅ Пустой стул у окна → `pustoy-stul-u-okna.md`
+378. ✅ Кто заберёт книги → `kto-zaberet-knigi.md` → `re-kto-zaberet-knigi.md`
+379. ✅ Подписки для тех, кто часто ездит поездом → `podpiski-na-poezd.md`
+380. ✅ Дата на пакетике → `data-na-paketike.md`
+381. ✅ Экземпляр для буфета → `ekzemplyar-dlya-bufeta.md` → `re-ekzemplyar-dlya-bufeta.md`
+382. ✅ Время отправления → `vremya-otpravleniya.md`
